@@ -7,8 +7,28 @@ const SP_SEASON = {
     mode: 'PERM_SEASON',
     seasonCode: [
       'act3autochess',
+      'V3_1_1'
+    ],
+    routeName: 'regulation_seq1_101',
+    menuitem: {
+      icon: '$regulation',
+      text: '规程 序列I 1.0.1',
+      subtext: 'Regulation Sequence I 1.0.1'
+    },
+    additionalParseParam: {
+      extraAddOp: [
+        "char_616_pithst",
+        "char_618_acrbot"
+      ]
+    }
+  },
+  2: {
+    mode: 'PERM_SEASON_ARC',
+    seasonCode: [
+      'act3autochess',
       'V3_1'
     ],
+    archiveFile: 'regulation_00.json',
     routeName: 'regulation_seq1',
     menuitem: {
       icon: '$regulation',
@@ -22,7 +42,7 @@ const SP_SEASON = {
       ]
     }
   },
-  2: {
+  3: {
     mode: 'ACTIVITY_SEASON_ARC',
     seasonCode: 'act2autochess',
     archiveFile: 'alliance_2nd_p2.json',
@@ -38,7 +58,7 @@ const SP_SEASON = {
       ]
     }
   },
-  3: {
+  4: {
     mode: 'ACTIVITY_SEASON_ARC',
     seasonCode: 'act2autochess',
     archiveFile: 'alliance_2nd.json',
@@ -54,7 +74,7 @@ const SP_SEASON = {
       ]
     }
   },
-  4: {
+  5: {
     mode: 'ACTIVITY_SEASON_ARC',
     seasonCode: 'act1autochess',
     archiveFile: 'alliance_1st.json',

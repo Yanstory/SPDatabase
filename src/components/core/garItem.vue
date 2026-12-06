@@ -28,7 +28,7 @@ const props = defineProps({
         v-if="gar.eventTypeDesc"
         width="18"
         style="filter: invert(1)"
-        :src="getImagePath(`卫戍协议：盟约_${gar.eventTypeSmallIcon}.png`)"
+        :src="getImagePath(`卫戍协议_特质类型_${gar.eventTypeDesc}.png`)"
       />
       &nbsp;{{ gar.eventTypeDesc }}
     </v-chip>

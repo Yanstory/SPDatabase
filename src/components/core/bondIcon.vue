@@ -28,7 +28,7 @@ const props = defineProps({
         class="position-absolute"
         style="left: 50%; top: 50%; transform: translate(-50%, -50%);"
         width="30"
-        :src="getImagePath(`卫戍协议：盟约_icon_${bond.id}.png`)"
+        :src="getImagePath(`卫戍协议_盟约_${bond.name}.png`)"
       />
       <div
         class="position-absolute"

@@ -104,9 +104,6 @@ defineExpose({
           >
             <v-card>
               <v-card-title :class="[`bg-${item.current ? 'primary-light' : item.color}`, `text-${item.current ? 'primary' : ''}`]">
-                <v-chip v-if="item.current" label color="primary" variant="elevated">
-                  当前
-                </v-chip>
                 {{ item.title }}
                 <div class="float-right">
                   <v-chip prepend-icon="mdi-clock-time-four-outline" size="small">
